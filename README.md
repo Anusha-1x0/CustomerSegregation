@@ -68,15 +68,11 @@ This project is part of the `Data-Analysis` repository, located under `Python/Cu
    ```bash
    git clone https://github.com/Anusha-1x0/CustomerSegregation.git
    ```
-2. Navigate to the project directory:
-   ```bash
-   cd Data-Analysis/Python/Customer Segregation/RFM Analysis
-   ```
-3. Install the required packages:
+2. Install the required packages:
    ```bash
    pip install -r requirements.txt
    ```
-4. Run the Jupyter notebook or the Python script:
+3. Run the Jupyter notebook or the Python script:
    ```bash
    jupyter notebook RFM_Analysis.ipynb
    ```

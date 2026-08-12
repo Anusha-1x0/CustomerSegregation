@@ -66,7 +66,7 @@ This project is part of the `Data-Analysis` repository, located under `Python/Cu
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/nehalbk/Data-Analysis.git
+   git clone https://github.com/Anusha-1x0/CustomerSegregation.git
    ```
 2. Navigate to the project directory:
    ```bash
